@@ -1,0 +1,15 @@
+###
+POST http://localhost:8080/api/v1/student
+Content-Type: application/json
+
+{
+  "name" : "Bilal",
+  "email" : "bilal.ahmed@gmail.com",
+  "dob" : "1995-12-17"
+}
+
+<> 2025-08-04T130304.415.json
+<> 2025-08-04T130206.415.json
+<> 2025-08-04T105022.415.json
+
+###
